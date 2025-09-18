@@ -7,7 +7,7 @@ export default function Home() {
   return (
     <div>
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-primary to-blue-800 text-primary-foreground">
+      <section className="relative bg-gradient-to-br from-primary to-primary/80 text-primary-foreground">
         <div className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-20" 
              style={{backgroundImage: "url('https://images.unsplash.com/photo-1513584684374-8bab748fbf90?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080')"}}></div>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
@@ -74,8 +74,8 @@ export default function Home() {
             
             <Card className="p-8 shadow-lg border border-border" data-testid="card-vetted-tenants">
               <CardContent className="p-0">
-                <div className="w-16 h-16 bg-green-100 rounded-lg flex items-center justify-center mb-6">
-                  <Users className="text-green-600 h-8 w-8" />
+                <div className="w-16 h-16 bg-accent/10 rounded-lg flex items-center justify-center mb-6">
+                  <Users className="text-accent h-8 w-8" />
                 </div>
                 <h3 className="text-xl font-semibold mb-4">Vetted Tenants</h3>
                 <p className="text-muted-foreground">We carefully screen and place reliable professionals who will treat your property with respect.</p>
