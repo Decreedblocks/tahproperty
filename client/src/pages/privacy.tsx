@@ -30,7 +30,7 @@ export default function Privacy() {
               <CardContent className="p-0">
                 <h2 className="text-2xl font-bold text-foreground mb-4">GDPR Compliance</h2>
                 <p className="text-muted-foreground mb-4">
-                  TAP Property is committed to complying with the General Data Protection Regulation (GDPR) and ensuring that your personal data is protected. As a UK-based company, we adhere to both UK GDPR and the Data Protection Act 2018.
+                  TAHPROPERTY is committed to complying with the General Data Protection Regulation (GDPR) and ensuring that your personal data is protected. As a UK-based company, we adhere to both UK GDPR and the Data Protection Act 2018.
                 </p>
                 <div className="bg-primary/5 p-4 rounded-lg border border-primary/10">
                   <p className="text-sm text-primary font-medium">
@@ -159,7 +159,7 @@ export default function Privacy() {
                 <Card className="bg-muted p-6" data-testid="contact-dpo-card">
                   <CardContent className="p-0">
                     <p className="font-medium text-foreground">Data Protection Officer</p>
-                    <p className="text-muted-foreground">TAP Property Ltd</p>
+                    <p className="text-muted-foreground">TAHPROPERTY Ltd</p>
                     <p className="text-muted-foreground">123 Property Lane, London, SW1A 1AA</p>
                     <p className="text-muted-foreground">Email: privacy@tahproperty.co.uk</p>
                     <p className="text-muted-foreground">Phone: +44 20 7123 4567</p>

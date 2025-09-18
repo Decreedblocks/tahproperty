@@ -28,8 +28,7 @@ function Router() {
           <div className="grid md:grid-cols-4 gap-8">
             <div>
               <div className="flex items-center mb-4">
-                <div className="text-2xl font-bold text-accent" data-testid="footer-logo-tap">TAP</div>
-                <div className="ml-2 text-sm" data-testid="footer-logo-property">Property</div>
+                <div className="text-2xl font-bold text-accent" data-testid="footer-logo-tahproperty">TAHPROPERTY</div>
               </div>
               <p className="text-sm text-gray-300 mb-4">
                 Guaranteed rent, zero headaches. Professional property management across the UK.
@@ -74,7 +73,7 @@ function Router() {
           
           <div className="border-t border-gray-700 mt-8 pt-8 text-center">
             <p className="text-sm text-gray-300">
-              © 2024 TAP Property Ltd. All rights reserved. | Registered in England and Wales: 12345678
+              © 2024 TAHPROPERTY Ltd. All rights reserved. | Registered in England and Wales: 12345678
             </p>
           </div>
         </div>

@@ -13,7 +13,7 @@ export default function Home() {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
           <div className="max-w-3xl">
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6" data-testid="hero-title">
-              Guarantee Rent, <span className="text-accent">Zero Headaches</span> with TAP Property
+              Guarantee Rent, <span className="text-accent">Zero Headaches</span> with TAHPROPERTY
             </h1>
             <p className="text-xl lg:text-2xl mb-8 text-primary-foreground/90" data-testid="hero-subtitle">
               Let your property be without lifting a finger. We lease your home long-term, take on full responsibility for maintenance, and sublet to reliable professionals.
@@ -44,7 +44,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-4" data-testid="features-title">
-              Why Choose TAP Property?
+              Why Choose TAHPROPERTY?
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto" data-testid="features-subtitle">
               We take the stress out of property management with our comprehensive service.
@@ -141,7 +141,7 @@ export default function Home() {
       <section className="py-16 lg:py-24 bg-primary text-primary-foreground">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl lg:text-4xl font-bold mb-6" data-testid="cta-title">Ready to Get Started?</h2>
-          <p className="text-xl mb-8" data-testid="cta-subtitle">Join hundreds of property owners who trust TAP Property with their investments.</p>
+          <p className="text-xl mb-8" data-testid="cta-subtitle">Join hundreds of property owners who trust TAHPROPERTY with their investments.</p>
           <Link href="/contact">
             <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 font-semibold text-lg px-8 py-4" data-testid="button-contact-us">
               Contact Us Today

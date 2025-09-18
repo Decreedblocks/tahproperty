@@ -9,7 +9,7 @@ export default function About() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
             <h1 className="text-4xl lg:text-5xl font-bold text-foreground mb-6" data-testid="about-hero-title">
-              About TAP Property
+              About TAHPROPERTY
             </h1>
             <p className="text-xl text-muted-foreground" data-testid="about-hero-subtitle">
               We're transforming property management across the UK with our innovative approach to guaranteed rental income and hassle-free property ownership.

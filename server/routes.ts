@@ -28,7 +28,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
       const companyNotification = await sendEmail({
         to: "hello@tahproperty.co.uk",
         from: "noreply@tahproperty.co.uk",
-        subject: "New Contact Form Submission - TAP Property",
+        subject: "New Contact Form Submission - TAHPROPERTY",
         text: `
 New contact form submission received:
 
@@ -61,26 +61,26 @@ Submitted at: ${submission.createdAt}
       const userConfirmation = await sendEmail({
         to: submissionData.email,
         from: "hello@tahproperty.co.uk",
-        subject: "Thank you for contacting TAP Property",
+        subject: "Thank you for contacting TAHPROPERTY",
         text: `
 Dear ${submissionData.firstName},
 
-Thank you for contacting TAP Property. We have received your message and will get back to you within 24 hours.
+Thank you for contacting TAHPROPERTY. We have received your message and will get back to you within 24 hours.
 
 Our team will review your inquiry and provide you with a comprehensive response about our guaranteed rent services.
 
 Best regards,
-TAP Property Team
+TAHPROPERTY Team
 
 ---
 This is an automated confirmation. Please do not reply to this email.
         `,
         html: `
-          <h2>Thank you for contacting TAP Property</h2>
+          <h2>Thank you for contacting TAHPROPERTY</h2>
           <p>Dear ${submissionData.firstName},</p>
-          <p>Thank you for contacting TAP Property. We have received your message and will get back to you within 24 hours.</p>
+          <p>Thank you for contacting TAHPROPERTY. We have received your message and will get back to you within 24 hours.</p>
           <p>Our team will review your inquiry and provide you with a comprehensive response about our guaranteed rent services.</p>
-          <p>Best regards,<br>TAP Property Team</p>
+          <p>Best regards,<br>TAHPROPERTY Team</p>
           <hr>
           <p><small>This is an automated confirmation. Please do not reply to this email.</small></p>
         `
